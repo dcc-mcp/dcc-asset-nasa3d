@@ -32,9 +32,11 @@ dccmcp update check
 dccmcp update
 ```
 
-`update` checks, downloads, and stages the latest CLI for the next launch. It
-does not update a running `dcc-mcp-server`; update that server in its own
-environment.
+`update` checks, downloads, and stages the latest CLI. In CLI v0.23.3, a later
+eligible command may apply it at startup; `--version`, `--help`, and read-only
+inspection commands leave the staged update in place. Skipping update
+maintenance also prevents automatic application. This does not update a
+running `dcc-mcp-server`; update that server in its own environment.
 
 ```bash
 dccmcp dcc-types
@@ -81,3 +83,8 @@ adapter import skill.
 
 - `search_nasa3d_assets`
 - `download_nasa3d_file`
+
+Downloads use the source file's basename in the selected output directory and
+overwrite an existing file with that name. Use a new directory or back up the
+existing file before downloading. The current tool annotation does not reflect
+this overwrite behavior.
