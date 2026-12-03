@@ -59,6 +59,8 @@ the `review_skill_improvement` prompt from `dcc-mcp-skills-creator`.
 
 Search and download files from the public
 [NASA-3D-Resources](https://github.com/nasa/NASA-3D-Resources) repository.
+Search uses GitHub's recursive tree without checking its truncation flag, so
+results may be incomplete. The requested `limit` can also restrict matches.
 
 ## Install
 

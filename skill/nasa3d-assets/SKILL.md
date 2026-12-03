@@ -26,6 +26,9 @@ Use this skill for files in the public NASA 3D Resources repository. Results
 include a usage notice because NASA brand identifiers and endorsement rules are
 separate from copyright status.
 
+Search uses GitHub's recursive tree without checking its truncation flag, so
+results may be incomplete. The requested `limit` can also restrict matches.
+
 `download_nasa3d_file` returns an `asset_descriptor` with the local file, source URL,
 and NASA usage attribution. Pass that descriptor to a DCC adapter import skill; this source
 skill does not modify a DCC scene.
