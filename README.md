@@ -34,8 +34,8 @@ dccmcp update
 
 `update` checks, downloads, and stages the latest CLI. In CLI v0.23.3, a later
 eligible command such as `dccmcp list` may apply it at startup. `--version`,
-`--help`, `update inspect`, and `update discover` leave it staged; not every
-read-only command has that behavior. Skipping update maintenance also prevents
+`--help`, `update inspect`, `update discover`, and `doctor` leave it staged;
+not every read-only command has that behavior. Skipping update maintenance prevents
 automatic application. This does not update a running `dcc-mcp-server`; update
 that server in its own environment.
 
