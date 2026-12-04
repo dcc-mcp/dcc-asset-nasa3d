@@ -18,6 +18,8 @@ jobs:
         include:
           - core-version: "0.19.90"
             core-spec: "dcc-mcp-core==0.19.90"
+          - core-version: "0.22.2"
+            core-spec: "dcc-mcp-core==0.22.2"
           - core-version: latest
             core-spec: dcc-mcp-core
     env:
