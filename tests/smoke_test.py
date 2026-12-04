@@ -49,12 +49,12 @@ def validate_skill() -> None:
 def compatibility_smoke() -> None:
     skill_text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
     frontmatter = yaml.safe_load(skill_text.split("---", 2)[1])
-    assert frontmatter["compatibility"] == "dcc-mcp-core 0.19.90+, Python 3.7+"
+    assert frontmatter["compatibility"] == "dcc-mcp-core 0.22.2+, Python 3.7+"
 
     marketplace = json.loads((ROOT / "marketplace.json").read_text(encoding="utf-8"))
-    assert marketplace["entries"][0]["min_core_version"] == "0.19.90"
+    assert marketplace["entries"][0]["min_core_version"] == "0.22.2"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "`dcc-mcp-core` 0.19.90 or newer" in readme
+    assert "`dcc-mcp-core` 0.22.2 or newer" in readme
 
 
 def descriptor_smoke() -> None:
