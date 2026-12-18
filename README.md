@@ -64,7 +64,9 @@ results may be incomplete. The requested `limit` can also restrict matches.
 
 ## Install
 
-Runtime execution requires `dcc-mcp-core` 0.19.90 or newer.
+Runtime execution requires `dcc-mcp-core` 0.22.2 or newer. Python 3.7
+compatibility is retained through the organization's 2026-12-31 support
+deadline; use a Python 3.7-compatible core release when running on Python 3.7.
 
 ```bash
 dccmcp marketplace add dcc-mcp/dcc-asset-nasa3d
